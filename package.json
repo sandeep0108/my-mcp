@@ -1,0 +1,27 @@
+{
+  "name": "my-mcp",
+  "version": "1.0.0",
+  "description": "A simple MCP (Model Context Protocol) server exposing weather, time, and calculator tools — runnable over stdio or HTTP.",
+  "main": "stdio.js",
+  "type": "module",
+  "scripts": {
+    "start": "node http.js",
+    "stdio": "node stdio.js",
+    "http": "node http.js",
+    "inspect": "npx @modelcontextprotocol/inspector"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "chatgpt",
+    "tools"
+  ],
+  "author": "Sandeep Thakkar",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "express": "^5.2.1",
+    "zod": "^4.3.6"
+  }
+}
